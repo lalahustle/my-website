@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <title>BrightPath team illustration</title>
+  <desc>Three colleagues collaborating around a table with a laptop and notes.</desc>
+  <rect width="800" height="420" rx="24" fill="#eef5f5"/>
+  <rect x="90" y="285" width="620" height="24" rx="12" fill="#176b70"/>
+  <rect x="180" y="309" width="22" height="70" fill="#123b4a"/>
+  <rect x="600" y="309" width="22" height="70" fill="#123b4a"/>
+  <rect x="335" y="190" width="130" height="90" rx="8" fill="#123b4a"/>
+  <rect x="347" y="202" width="106" height="64" rx="4" fill="#d7eeee"/>
+  <circle cx="235" cy="145" r="38" fill="#d99a70"/>
+  <circle cx="400" cy="118" r="40" fill="#9a6246"/>
+  <circle cx="565" cy="145" r="38" fill="#c47f59"/>
+  <path d="M170 260 Q235 175 300 260 Z" fill="#e2b84b"/>
+  <path d="M330 245 Q400 155 470 245 Z" fill="#2c8c87"/>
+  <path d="M500 260 Q565 175 630 260 Z" fill="#58738a"/>
+</svg>
